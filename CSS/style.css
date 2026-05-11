@@ -1,4 +1,9 @@
 /* ====================
+    IMPORT
+ ==================== */
+@import url("../ASSETS/FONT-Montessart/misc/Montserrat-Font.css");
+
+/* ====================
     RESET
  ==================== */
 ::after,
@@ -20,6 +25,8 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    font-family: "Montserrat", sans-serif;
 }
 
 /* ====================
