@@ -1,7 +1,19 @@
 /* ====================
     IMPORT
  ==================== */
-@import url("../ASSETS/FONT-Montessart/misc/Montserrat-Font.css");
+@import url("../ASSETS/FONT\ -\ Montserrat/misc/Montserrat-Font.css");
+
+/* ====================
+    ROOT - Variables
+ ==================== */
+:root {
+    --color-tag: #057dcd;
+    --color-style-git: #a9d846;
+    --color-style-command: #8ae5cb;
+    --color-style-comment: #a9d846;
+
+    --color-background-code: #0d1016;
+}
 
 /* ====================
     RESET
@@ -34,6 +46,7 @@ body {
  ==================== */
 .title {
     text-transform: uppercase;
+    margin: 20px 0;
 }
 
 /* ====================
@@ -50,11 +63,13 @@ body {
     gap: 10px;
     padding: 10px;
 
-    border: 2px solid black;
+    border: none;
     border-radius: 12px;
 }
 
 .card {
+    cursor: crosshair;
+
     width: 100%;
     height: 100%;
     padding: 10px;
@@ -63,23 +78,59 @@ body {
     flex-direction: column;
     gap: 10px;
 
-    border: 2px solid black;
+    border: none;
     border-radius: 12px;
+
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+        rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+
+    transition: transform 0.35s ease;
+}
+
+.card:hover {
+    transform: translatey(-10px);
 }
 
 .card__tag {
-    font-weight: 600;
+    font-weight: 500;
     font-size: 0.8rem;
+    color: var(--color-tag);
+    text-align: justify;
 }
 
 .card__title {
+    width: 90%;
+    padding: 8px;
+    background-color: var(--color-background-code);
+    border-radius: 6px;
+
     transform: translateX(10px);
+
     font-size: 1.3rem;
-    font-family: sans-serif;
+    font-weight: 400;
 }
 
 .card__text {
     width: 100%;
-    text-align: center;
+    text-align: justify;
+    margin-bottom: 5px;
+
     font-size: 1rem;
+    font-weight: 500;
+}
+
+/* ====================
+    GIT STYLE
+ ==================== */
+.git-style {
+    color: var(--color-style-git);
+}
+
+.command-style {
+    color: var(--color-style-command);
+}
+
+.comment-style {
+    color: var(--color-style-comment);
 }
